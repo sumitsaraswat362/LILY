@@ -1,0 +1,11 @@
+.git/
+__pycache__/
+*.pyc
+.venv/
+venv/
+temp_frames/
+generate_lily_animation.py
+app.py
+requirements.txt
+requirements-render.txt
+README.md
